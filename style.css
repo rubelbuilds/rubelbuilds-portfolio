@@ -312,3 +312,49 @@ footer {
   animation: heroFloat 2s ease-in-out infinite !important;
 }
 
+
+/* Animated Neon Background */
+body {
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  top: 15%;
+  left: -150px;
+  border-radius: 50%;
+  background: rgba(56, 189, 248, 0.13);
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: -1;
+  animation: neonMove 9s ease-in-out infinite alternate;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  right: -150px;
+  bottom: 5%;
+  border-radius: 50%;
+  background: rgba(168, 85, 247, 0.14);
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: -1;
+  animation: neonMove 11s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes neonMove {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(100px, 80px);
+  }
+}
+
