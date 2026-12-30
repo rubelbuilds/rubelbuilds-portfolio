@@ -256,3 +256,54 @@ footer {
     min-height: 65vh;
   }
 }
+
+/* Animated Hero Section */
+#home h1 {
+  animation: heroGlow 3s ease-in-out infinite alternate;
+}
+
+#home p {
+  animation: heroFade 1.2s ease both;
+}
+
+#home .btn {
+  animation: heroFloat 3s ease-in-out infinite;
+}
+
+@keyframes heroGlow {
+  from {
+    filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.2));
+  }
+  to {
+    filter: drop-shadow(0 0 18px rgba(168, 85, 247, 0.65));
+  }
+}
+
+@keyframes heroFade {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #home h1,
+  #home p,
+  #home .btn {
+    animation: none;
+  }
+}
+
