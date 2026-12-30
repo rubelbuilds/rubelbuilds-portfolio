@@ -266,3 +266,24 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* Mobile Tap Animation */
+.project-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.project-card:active {
+  transform: scale(0.97);
+  box-shadow: 0 5px 20px rgba(20, 70, 130, 0.18);
+}
+
+.project-actions a:active,
+.btn:active {
+  transform: scale(0.95);
+}
+
+.project-actions a,
+.btn {
+  transition: transform 0.2s ease, background 0.2s ease;
+}
