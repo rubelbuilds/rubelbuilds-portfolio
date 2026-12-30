@@ -19,3 +19,28 @@ if (footer) {
   footer.textContent =
     `© ${new Date().getFullYear()} RubelBuilds. All rights reserved.`;
 }
+
+// Scroll Reveal Controller
+document.addEventListener("DOMContentLoaded", () => {
+  const elements = document.querySelectorAll(
+    "section, .project-card"
+  );
+
+  elements.forEach(element => {
+    element.classList.add("reveal");
+  });
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("active");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.15
+  });
+
+  elements.forEach(element => observer.observe(element));
+});
+
