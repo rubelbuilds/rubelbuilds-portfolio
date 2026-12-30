@@ -1,29 +1,20 @@
+// Smooth navigation
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener("click", function (event) {
+    const target = document.querySelector(this.getAttribute("href"));
 
-// RubelBuilds Portfolio
-
-document.addEventListener("DOMContentLoaded", () => {
-
-  // Current year in footer
-  const footer = document.querySelector("footer p");
-
-  if (footer) {
-    footer.textContent =
-      `© ${new Date().getFullYear()} RubelBuilds. All rights reserved.`;
-  }
-
-  // Smooth navigation
-  document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener("click", event => {
-      const target = document.querySelector(link.getAttribute("href"));
-
-      if (target) {
-        event.preventDefault();
-        target.scrollIntoView({
-          behavior: "smooth"
-        });
-      }
-    });
+    if (target) {
+      event.preventDefault();
+      target.scrollIntoView({
+        behavior: "smooth"
+      });
+    }
   });
-
-  console.log("RubelBuilds Portfolio Loaded Successfully!");
 });
+
+// Footer year
+const year = document.querySelector("footer p");
+
+if (year) {
+  year.textContent = `© ${new Date().getFullYear()} RubelBuilds. All rights reserved.`;
+}
