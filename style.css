@@ -299,11 +299,16 @@ footer {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  #home h1,
-  #home p,
-  #home .btn {
-    animation: none;
-  }
+
+#home h1 {
+  animation: heroGlow 2s ease-in-out infinite alternate !important;
+}
+
+#home p {
+  animation: heroFade 1.5s ease both !important;
+}
+
+#home .btn {
+  animation: heroFloat 2s ease-in-out infinite !important;
 }
 
