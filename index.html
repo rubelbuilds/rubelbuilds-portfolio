@@ -3,94 +3,89 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="RubelBuilds - Developer portfolio and projects.">
   <title>RubelBuilds | Developer Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <a href="#" class="logo">Rubel<span>Builds.</span></a>
-    <nav>
+<header>
+  <nav class="navbar">
+    <h2 class="logo">RubelBuilds</h2>
+    <div class="nav-links">
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
-    </nav>
-  </header>
+    </div>
+  </nav>
+</header>
 
-  <main>
-    <section class="hero" id="home">
-      <p class="tag">WELCOME TO MY PORTFOLIO</p>
-      <h1>Building Digital<br><span>Experiences.</span></h1>
-      <p class="description">
-        Hi, I'm Rubel. I explore technology, build
-        Android applications, AI projects and web experiences.
-      </p>
-      <div class="actions">
-        <a class="primary-btn" href="#projects">Explore Projects</a>
-        <a class="secondary-btn" href="https://github.com/rubelbuilds"
-           target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+<section class="hero" id="home">
+  <p>Hello, I'm</p>
+  <h1>Mahmud Rubel</h1>
+  <h3>Developer • Creator • Innovator</h3>
+  <p>I build Android apps, modern websites and useful developer tools.</p>
+  <a class="btn" href="#projects">Explore My Projects</a>
+</section>
+
+<section class="about" id="about">
+  <p class="section-tag">ABOUT ME</p>
+  <h2>Building Ideas Into Reality</h2>
+  <p>I'm a developer interested in Android applications, AI and web development.</p>
+</section>
+
+<section class="projects" id="projects">
+  <p class="section-tag">MY WORK</p>
+  <h2>Featured Projects</h2>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <div class="project-image jonas-image">🤖</div>
+      <h3>JONAS</h3>
+      <p>An AI-powered Android assistant with Gemini AI and voice interaction.</p>
+      <span>Android · Java · AI</span>
+      <div class="project-actions">
+        <a href="https://github.com/rubelbuilds/JARVIS-Android" target="_blank">View on GitHub →</a>
+        <a href="https://github.com/rubelbuilds/JARVIS-Android" target="_blank">Details →</a>
       </div>
-    </section>
+    </div>
 
-    <section class="section" id="about">
-      <p class="tag">ABOUT ME</p>
-      <h2>Turning Ideas Into Reality.</h2>
-      <p>
-        I'm an independent developer interested in Android,
-        Artificial Intelligence, Web Development and Python.
-        I enjoy learning and building useful digital projects.
-      </p>
-    </section>
-
-    <section class="section" id="projects">
-      <p class="tag">MY WORK</p>
-      <h2>Featured Projects</h2>
-
-      <div class="project-grid">
-
-        <article class="project-card">
-          <h3>JONAS</h3>
-          <p>An AI-powered Android assistant with Gemini AI and voice interaction.</p>
-          <span>Android · Java · AI</span>
-          <br><br>
-          <a href="https://github.com/rubelbuilds/JARVIS-Android"
-             target="_blank" rel="noopener noreferrer">View on GitHub →</a>
-        </article>
-
-        <article class="project-card">
-          <h3>RubelBuilds Portfolio</h3>
-          <p>My personal developer portfolio website.</p>
-          <span>HTML · CSS · JavaScript</span>
-          <br><br>
-          <a href="https://github.com/rubelbuilds/rubelbuilds-portfolio"
-             target="_blank" rel="noopener noreferrer">View on GitHub →</a>
-        </article>
-
-        <article class="project-card">
-          <h3>DEVKIT</h3>
-          <p>A collection of useful developer tools.</p>
-          <span>Coming Soon</span>
-        </article>
-
+    <div class="project-card">
+      <div class="project-image portfolio-image">💻</div>
+      <h3>RubelBuilds Portfolio</h3>
+      <p>My personal developer portfolio website.</p>
+      <span>HTML · CSS · JavaScript</span>
+      <div class="project-actions">
+        <a href="https://github.com/rubelbuilds/rubelbuilds-portfolio" target="_blank">View on GitHub →</a>
+        <a href="https://rubelbuilds.github.io/rubelbuilds-portfolio/" target="_blank">Live Demo →</a>
       </div>
-    </section>
+    </div>
 
-    <section class="section contact" id="contact">
-      <p class="tag">GET IN TOUCH</p>
-      <h2>Let's Build Something.</h2>
-      <a class="primary-btn" href="https://github.com/rubelbuilds"
-         target="_blank" rel="noopener noreferrer">Connect on GitHub</a>
-    </section>
-  </main>
+    <div class="project-card">
+      <div class="project-image devkit-image">🛠️</div>
+      <h3>DEVKIT</h3>
+      <p>A collection of useful developer tools.</p>
+      <span>Tools · Utilities · Dev</span>
+      <div class="project-actions">
+        <a href="#contact">Coming Soon →</a>
+      </div>
+    </div>
 
-  <footer>
-    <p>© 2026 RubelBuilds. All rights reserved.</p>
-    <p>Built with passion and code.</p>
-  </footer>
+  </div>
+</section>
 
-  <script src="script.js"></script>
+<section class="contact" id="contact">
+  <p class="section-tag">GET IN TOUCH</p>
+  <h2>Let's Build Something.</h2>
+  <p>Have an idea? Let's connect and create something useful.</p>
+  <a class="btn" href="https://github.com/rubelbuilds" target="_blank">Connect on GitHub</a>
+</section>
+
+<footer>
+  <p>© 2026 RubelBuilds. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

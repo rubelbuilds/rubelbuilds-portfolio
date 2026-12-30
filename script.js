@@ -1,6 +1,6 @@
 // Smooth navigation
 document.querySelectorAll('a[href^="#"]').forEach(link => {
-  link.addEventListener("click", function (event) {
+  link.addEventListener("click", function(event) {
     const target = document.querySelector(this.getAttribute("href"));
 
     if (target) {
@@ -12,9 +12,10 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
   });
 });
 
-// Footer year
-const year = document.querySelector("footer p");
+// Automatic footer year
+const footer = document.querySelector("footer p");
 
-if (year) {
-  year.textContent = `© ${new Date().getFullYear()} RubelBuilds. All rights reserved.`;
+if (footer) {
+  footer.textContent =
+    `© ${new Date().getFullYear()} RubelBuilds. All rights reserved.`;
 }
