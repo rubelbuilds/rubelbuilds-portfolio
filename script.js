@@ -44,3 +44,20 @@ document.addEventListener("DOMContentLoaded", () => {
   elements.forEach(element => observer.observe(element));
 });
 
+
+// Mobile Project Card Touch Glow
+document.querySelectorAll(".project-card").forEach(card => {
+  card.addEventListener("pointerdown", () => {
+    card.classList.add("touch-glow");
+  });
+
+  const removeGlow = () => {
+    setTimeout(() => {
+      card.classList.remove("touch-glow");
+    }, 700);
+  };
+
+  card.addEventListener("pointerup", removeGlow);
+  card.addEventListener("pointercancel", removeGlow);
+  card.addEventListener("pointerleave", removeGlow);
+});
