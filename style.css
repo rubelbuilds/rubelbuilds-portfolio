@@ -436,3 +436,127 @@ body::after {
   opacity: 1;
 }
 
+
+/* Touch Ripple Effect */
+.project-card {
+  overflow: hidden;
+}
+
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(56, 189, 248, 0.35);
+  transform: scale(0);
+  animation: rippleExpand 0.65s ease-out;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes rippleExpand {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+
+/* Animated Neon Navigation */
+nav ul a {
+  position: relative;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+nav ul a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  box-shadow: 0 0 10px #38bdf8;
+  transition: width 0.3s ease;
+}
+
+nav ul a:hover::after,
+nav ul a:focus-visible::after {
+  width: 100%;
+}
+
+
+/* Neon Statistics Section */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding-top: 35px;
+  padding-bottom: 35px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 28px 15px;
+  background: linear-gradient(145deg, #11172b, #18213b);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-7px);
+  border-color: #a855f7;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.2);
+}
+
+.stat-card h3 {
+  font-size: 36px;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.stat-card p {
+  color: #9ba8c5;
+  font-size: 14px;
+}
+
+@media (max-width: 560px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Back To Top Button */
+#backToTop {
+  position: fixed;
+  right: 20px;
+  bottom: 25px;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #38bdf8;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0284c7, #7c3aed);
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: 0.3s ease;
+  z-index: 999;
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.3);
+}
+
+#backToTop.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#backToTop:active {
+  transform: scale(0.9);
+}
+

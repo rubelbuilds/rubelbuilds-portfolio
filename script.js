@@ -61,3 +61,45 @@ document.querySelectorAll(".project-card").forEach(card => {
   card.addEventListener("pointercancel", removeGlow);
   card.addEventListener("pointerleave", removeGlow);
 });
+
+// Project Card Touch Ripple
+document.querySelectorAll(".project-card").forEach(card => {
+  card.addEventListener("pointerdown", event => {
+    const rect = card.getBoundingClientRect();
+
+    const ripple = document.createElement("span");
+    ripple.className = "ripple-effect";
+
+    const size = Math.max(rect.width, rect.height);
+
+    ripple.style.width = size + "px";
+    ripple.style.height = size + "px";
+    ripple.style.left = (event.clientX - rect.left - size / 2) + "px";
+    ripple.style.top = (event.clientY - rect.top - size / 2) + "px";
+
+    card.appendChild(ripple);
+
+    setTimeout(() => ripple.remove(), 700);
+  });
+});
+
+
+// Back To Top Controller
+const backToTopButton = document.getElementById("backToTop");
+
+if (backToTopButton) {
+  window.addEventListener("scroll", () => {
+    backToTopButton.classList.toggle(
+      "show",
+      window.scrollY > 300
+    );
+  });
+
+  backToTopButton.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+}
+
