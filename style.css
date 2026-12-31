@@ -560,3 +560,90 @@ nav ul a:focus-visible::after {
   transform: scale(0.9);
 }
 
+
+/* Animated Typing Cursor */
+.typing-cursor {
+  display: inline-block;
+  color: #38bdf8;
+  font-weight: bold;
+  animation: cursorBlink 0.7s step-end infinite;
+}
+
+@keyframes cursorBlink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Interactive Button Glow */
+.btn {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  transform: translateY(-4px);
+  box-shadow:
+    0 0 12px #38bdf8,
+    0 0 25px rgba(168, 85, 247, 0.6);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+/* Scroll Progress Bar */
+#scrollProgress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 4px;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  box-shadow: 0 0 12px #38bdf8;
+  z-index: 10000;
+  transition: width 0.1s linear;
+}
+
+/* Preloader Animation */
+#preloader {
+  position: fixed;
+  inset: 0;
+  background: #080d1b;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  z-index: 20000;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+#preloader.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+#preloader p {
+  color: #38bdf8;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba(56, 189, 248, 0.2);
+  border-top-color: #38bdf8;
+  border-right-color: #a855f7;
+  border-radius: 50%;
+  animation: loaderSpin 0.8s linear infinite;
+}
+
+@keyframes loaderSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
