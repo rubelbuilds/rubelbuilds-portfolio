@@ -169,3 +169,37 @@ window.addEventListener("load", () => {
     }, 500);
   }
 });
+
+// Contact Form EmailJS Integration
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    if (!contactForm.checkValidity()) {
+      contactForm.reportValidity();
+      return;
+    }
+
+    const status = document.getElementById("formStatus");
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+
+    submitButton.disabled = true;
+    status.textContent = "Sending message...";
+
+    try {
+      await emailjs.sendForm("service_odaa194", "template_fthrdrp", contactForm);
+      status.textContent = "Message sent successfully!";
+      contactForm.reset();
+    } catch (error) {
+      console.error("EmailJS error:", error);
+      status.textContent = "EmailJS Error: " + (error.text || error.message || JSON.stringify(error));
+    } finally {
+      submitButton.disabled = false;
+    }
+  });
+}
+
+// Initialize EmailJS
+emailjs.init({ publicKey: "lurzgf_0Cea158vdh" });

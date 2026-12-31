@@ -95,7 +95,13 @@
   <p class="section-tag">GET IN TOUCH</p>
   <h2>Let's Build Something.</h2>
   <p>Have an idea? Let's connect and create something useful.</p>
-  <a class="btn" href="https://github.com/rubelbuilds" target="_blank">Connect on GitHub</a>
+  <form id="contactForm" class="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button class="btn" type="submit">Send Message</button>
+    <p id="formStatus" aria-live="polite"></p>
+  </form>
 </section>
 
 <button id="backToTop" aria-label="Back to top">↑</button>
@@ -104,6 +110,7 @@
   <p>© 2026 RubelBuilds. All rights reserved.</p>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
