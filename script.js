@@ -203,3 +203,28 @@ if (contactForm) {
 
 // Initialize EmailJS
 emailjs.init({ publicKey: "lurzgf_0Cea158vdh" });
+
+// Dark / Light Theme Toggle (persistent)
+(function () {
+  const toggle = document.getElementById("themeToggle");
+  if (!toggle) return;
+  const label = toggle.querySelector(".theme-toggle-label");
+  const icon = toggle.querySelector("span[aria-hidden]");
+  function applyTheme(theme, save) {
+    document.documentElement.dataset.theme = theme;
+    const isLight = theme === "light";
+    toggle.setAttribute("aria-pressed", String(isLight));
+    toggle.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+    if (label) label.textContent = isLight ? "Dark" : "Light";
+    if (icon) icon.innerHTML = isLight ? "&#9790;" : "&#9728;";
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", isLight ? "#eef3ff" : "#070a16");
+    if (save) {
+      try { localStorage.setItem("rubelbuilds-theme", theme); } catch (e) {}
+    }
+  }
+  applyTheme(document.documentElement.dataset.theme === "light" ? "light" : "dark", false);
+  toggle.addEventListener("click", () => {
+    applyTheme(document.documentElement.dataset.theme === "light" ? "dark" : "light", true);
+  });
+})();
