@@ -18,31 +18,6 @@ if (footer) {
     `© ${new Date().getFullYear()} RubelBuilds. All rights reserved.`;
 }
 
-// Scroll Reveal Controller
-document.addEventListener("DOMContentLoaded", () => {
-  const elements = document.querySelectorAll(
-    "section, .project-card"
-  );
-
-  elements.forEach(element => {
-    element.classList.add("reveal", "active");
-  });
-
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("active");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, {
-    threshold: 0.15
-  });
-
-  elements.forEach(element => observer.observe(element));
-});
-
-
 // Mobile Project Card Touch Glow
 document.querySelectorAll(".project-card").forEach(card => {
   card.addEventListener("pointerdown", () => {
@@ -98,45 +73,6 @@ if (backToTopButton) {
   });
 }
 
-
-// Animated Hero Typing Effect
-const typingElement = document.getElementById("typingText");
-
-if (typingElement) {
-  const typingWords = [
-    "Building Digital Experiences.",
-    "Creating Android Apps.",
-    "Exploring Artificial Intelligence.",
-    "Turning Ideas Into Reality."
-  ];
-
-  let wordIndex = 0;
-  let charIndex = 0;
-  let deleting = false;
-
-  function typeEffect() {
-    const currentWord = typingWords[wordIndex];
-
-    typingElement.textContent = currentWord.substring(0, charIndex);
-
-    if (!deleting && charIndex < currentWord.length) {
-      charIndex++;
-      setTimeout(typeEffect, 90);
-    } else if (!deleting) {
-      deleting = true;
-      setTimeout(typeEffect, 1300);
-    } else if (charIndex > 0) {
-      charIndex--;
-      setTimeout(typeEffect, 45);
-    } else {
-      deleting = false;
-      wordIndex = (wordIndex + 1) % typingWords.length;
-      setTimeout(typeEffect, 350);
-    }
-  }
-
-  typeEffect();
-}
 
 // Scroll Progress Controller
 const scrollProgress = document.getElementById("scrollProgress");

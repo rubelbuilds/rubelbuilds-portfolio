@@ -137,3 +137,19 @@ html[data-theme="light"] .profile-photo{box-shadow:0 20px 45px rgba(15,35,80,.2)
 
 /* anti layout-shift: typing headline reserved height, no perceived auto-scroll */
 body{overflow-anchor:none}.hero h1{min-height:2.3em}@media(max-width:620px){.hero{min-height:auto;padding-top:130px}.hero h1{min-height:4.6em}}
+
+/* v7: stop slow perceived auto-scroll on mobile.
+   Root cause: typing headline above About changed height as phrases
+   wrapped to more lines than the reserved min-height, pushing content
+   down/up slowly. Headline is now static; also kill continuous
+   drift/pulse/blink animations and backdrop-filter repaint on mobile. */
+.hero h1{min-height:0}
+@media(max-width:620px){
+  .hero{min-height:auto;padding-top:64px}
+  .hero h1{min-height:0}
+  body::before,body::after,.hero::before{animation:none;display:none}
+  .status-dot,.typing-cursor,.loader{animation:none}
+  .navbar,.about,.stat-card,.skill-card,.project-card,.contact-form,footer,.secondary-btn,.shot-label{backdrop-filter:none;-webkit-backdrop-filter:none}
+  header{position:static}
+  *{scroll-behavior:auto!important}
+}
