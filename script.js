@@ -202,7 +202,8 @@ if (window.emailjs) emailjs.init({ publicKey: "lurzgf_0Cea158vdh" });
     "Habit Tracker": { version: "Live website", features: ["Daily check-ins and streaks", "Weekly and monthly charts", "Categories and stats", "Export and import JSON"] },
     "QR Generator": { version: "Live website", features: ["QR for text, links, WiFi, email, phone and SMS", "Custom colours and sizes", "Download PNG", "Works offline in the browser"] },
     "Pomodoro Timer": { version: "Live website", features: ["25 / 5 / 15 presets and custom durations", "Progress ring and session counter", "Sound and browser notifications", "Daily focus stats"] },
-    "PDF Reader": { version: "Latest release", features: ["Open PDF files from your device", "Page thumbnails and go-to-page", "Zoom, fit width and rotate", "Full-text search with highlights", "Offline web + Android APK, files stay on device"] }
+    "PDF Reader": { version: "Latest release", features: ["Open PDF files from your device", "Page thumbnails and go-to-page", "Zoom, fit width and rotate", "Full-text search with highlights", "Offline web + Android APK, files stay on device"] },
+    "Video to MP3": { version: "Live website", features: ["Convert MP4, WebM, MOV and more to MP3", "Bitrate choice 64 to 320 kbps", "Optional trim start and end", "Live progress, play and download result", "Runs in browser, files never uploaded"] }
   };
   const catNames = { android: "Android App", web: "Web App", ai: "AI Project", devtools: "Developer Tool" };
   const modal = document.getElementById("projectModal");
