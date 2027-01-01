@@ -5,9 +5,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 
     if (target) {
       event.preventDefault();
-      target.scrollIntoView({
-        behavior: "smooth"
-      });
+      target.scrollIntoView({ behavior: "auto", block: "start" });
     }
   });
 });
@@ -27,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
   );
 
   elements.forEach(element => {
-    element.classList.add("reveal");
+    element.classList.add("reveal", "active");
   });
 
   const observer = new IntersectionObserver(entries => {
@@ -96,10 +94,7 @@ if (backToTopButton) {
   });
 
   backToTopButton.addEventListener("click", () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
-    });
+    window.scrollTo({ top: 0, behavior: "auto" });
   });
 }
 
