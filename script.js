@@ -204,7 +204,8 @@ if (window.emailjs) emailjs.init({ publicKey: "lurzgf_0Cea158vdh" });
     "Pomodoro Timer": { version: "Live website", features: ["25 / 5 / 15 presets and custom durations", "Progress ring and session counter", "Sound and browser notifications", "Daily focus stats"] },
     "PDF Reader": { version: "Latest release", features: ["Open PDF files from your device", "Page thumbnails and go-to-page", "Zoom, fit width and rotate", "Full-text search with highlights", "Offline web + Android APK, files stay on device"] },
     "Video to MP3": { version: "Live website", features: ["Convert MP4, WebM, MOV and more to MP3", "Bitrate choice 64 to 320 kbps", "Optional trim start and end", "Live progress, play and download result", "Runs in browser, files never uploaded"] },
-    "Video Downloader": { version: "Android APK", features: ["YouTube, Facebook and Instagram links", "Quality up to 4K when the source has it", "Audio MP3 option", "Share a video to the app to paste the link", "Saves to Download/RubelDownloader"] }
+    "Video Downloader": { version: "Android APK", features: ["YouTube, Facebook and Instagram links", "Quality up to 4K when the source has it", "Audio MP3 option", "Share a video to the app to paste the link", "Saves to Download/RubelDownloader"] },
+    "Rubel Music": { version: "Android APK (GitHub Actions)", features: ["Liquid glass UI with glass player", "Equalizer with presets, band sliders, bass boost and virtualizer", "Background play with notification controls", "Full playback for songs on your phone", "Online search with song previews, favourites, shuffle and repeat"] }
   };
   const catNames = { android: "Android App", web: "Web App", ai: "AI Project", devtools: "Developer Tool" };
   const modal = document.getElementById("projectModal");
