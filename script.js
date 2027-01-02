@@ -205,6 +205,7 @@ if (window.emailjs) emailjs.init({ publicKey: "lurzgf_0Cea158vdh" });
     "PDF Reader": { version: "Latest release", features: ["Open PDF files from your device", "Page thumbnails and go-to-page", "Zoom, fit width and rotate", "Full-text search with highlights", "Offline web + Android APK, files stay on device"] },
     "Video to MP3": { version: "Live website", features: ["Convert MP4, WebM, MOV and more to MP3", "Bitrate choice 64 to 320 kbps", "Optional trim start and end", "Live progress, play and download result", "Runs in browser, files never uploaded"] },
     "Video Downloader": { version: "Android APK", features: ["YouTube, Facebook and Instagram links", "Quality up to 4K when the source has it", "Audio MP3 option", "Share a video to the app to paste the link", "Saves to Download/RubelDownloader"] },
+    "Rubel Media Player": { version: "v1.0.0", features: ["MP4, MKV, WebM, MOV and stream URLs (HLS/DASH/RTSP)", "AC3/EAC3/DTS audio via FFmpeg decoder", "Embedded + external SRT/VTT subtitles, audio track switch", "Pinch zoom, pan, Fit/Fill/Crop/Stretch, landscape on play", "Speed 0.25x-3x, gestures, PiP, resume, liquid glass themes"] },
   };
   const catNames = { android: "Android App", web: "Web App", ai: "AI Project", devtools: "Developer Tool" };
   const modal = document.getElementById("projectModal");
